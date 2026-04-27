@@ -1,0 +1,7 @@
+{
+  "best_params": {
+    "clf__C": 1.0,
+    "class_weight": "balanced"
+  },
+  "best_cv_score": null
+}

@@ -1,0 +1,95 @@
+paths:
+  raw_data_dir: data/raw
+  processed_data_dir: data/processed
+  results_dir: results
+  model_dir: models/saved
+dataset:
+  project_files:
+    tensorflow: tensorflow.csv
+    pytorch: pytorch.csv
+    keras: keras.csv
+    incubator-mxnet: incubator-mxnet.csv
+    caffe: caffe.csv
+  text_fields:
+  - Title
+  - Body
+vectorizer:
+  ngram_range:
+  - 1
+  - 2
+  min_df: 2
+  max_df: 0.95
+  sublinear_tf: true
+  stop_words: null
+  max_features: 1000
+baseline:
+  family: gaussian_nb
+  var_smoothing: 1.0e-09
+  var_smoothing_grid:
+  - 1.0e-12
+  - 1.0e-11
+  - 1.0e-10
+  - 1.0e-09
+  - 1.0e-08
+  - 1.0e-07
+  - 1.0e-06
+  - 1.0e-05
+  - 0.0001
+  - 0.001
+  - 0.01
+  - 0.1
+  - 1.0
+  cv_folds: 5
+  scoring: roc_auc
+proposed:
+  solver: liblinear
+  max_iter: 2000
+  class_weight: balanced
+  C: 1.0
+  C_grid:
+  - 0.1
+  - 0.5
+  - 1.0
+  - 2.0
+  - 5.0
+  cv_folds: 3
+  scoring: f1
+evaluation:
+  random_seeds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  - 16
+  - 17
+  - 18
+  - 19
+  - 20
+  - 21
+  - 22
+  - 23
+  - 24
+  - 25
+  - 26
+  - 27
+  - 28
+  - 29
+  test_size: 0.3
+  confidence_thresholds:
+  - 0.5
+  - 0.6
+  - 0.7
+  - 0.8
+  explanation_top_k: 5

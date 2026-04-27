@@ -1,0 +1,127 @@
+[
+  {
+    "issue_id": "tensorflow-15049",
+    "project": "tensorflow",
+    "true_label": 0,
+    "predicted_label": 0,
+    "confidence": 0.836068839538221,
+    "top_terms": [
+      {
+        "term": "error",
+        "contribution": 0.4271299383139559
+      },
+      {
+        "term": "saved",
+        "contribution": 0.3576013723086702
+      },
+      {
+        "term": "following error",
+        "contribution": 0.2308613013728048
+      },
+      {
+        "term": "successfully",
+        "contribution": 0.14248996967027464
+      },
+      {
+        "term": "get the",
+        "contribution": 0.12750723318930607
+      }
+    ]
+  },
+  {
+    "issue_id": "tensorflow-26068",
+    "project": "tensorflow",
+    "true_label": 1,
+    "predicted_label": 1,
+    "confidence": 0.8390203327442275,
+    "top_terms": [
+      {
+        "term": "100",
+        "contribution": 0.4093169729545103
+      },
+      {
+        "term": "dataset",
+        "contribution": 0.3900627386542134
+      },
+      {
+        "term": "trained",
+        "contribution": 0.3398897165828091
+      },
+      {
+        "term": "model",
+        "contribution": 0.24167857189884906
+      },
+      {
+        "term": "different",
+        "contribution": 0.2270435193007026
+      }
+    ]
+  },
+  {
+    "issue_id": "tensorflow-22251",
+    "project": "tensorflow",
+    "true_label": 0,
+    "predicted_label": 0,
+    "confidence": 0.993212172987627,
+    "top_terms": [
+      {
+        "term": "error",
+        "contribution": 2.183041789791624
+      },
+      {
+        "term": "library",
+        "contribution": 1.0513697605334287
+      }
+    ]
+  },
+  {
+    "issue_id": "pytorch-671",
+    "project": "pytorch",
+    "true_label": 0,
+    "predicted_label": 0,
+    "confidence": 0.9331050709148911,
+    "top_terms": [
+      {
+        "term": "now",
+        "contribution": 0.3071308512007381
+      },
+      {
+        "term": "no",
+        "contribution": 0.17418517706962297
+      },
+      {
+        "term": "or",
+        "contribution": 0.12208398624592384
+      }
+    ]
+  },
+  {
+    "issue_id": "tensorflow-25151",
+    "project": "tensorflow",
+    "true_label": 0,
+    "predicted_label": 0,
+    "confidence": 0.9416545497716827,
+    "top_terms": [
+      {
+        "term": "line",
+        "contribution": 0.1743577964727804
+      },
+      {
+        "term": "failed",
+        "contribution": 0.16117211464909362
+      },
+      {
+        "term": "file",
+        "contribution": 0.16099608947543328
+      },
+      {
+        "term": "py line",
+        "contribution": 0.15460624245691293
+      },
+      {
+        "term": "build",
+        "contribution": 0.13918562670263762
+      }
+    ]
+  }
+]
